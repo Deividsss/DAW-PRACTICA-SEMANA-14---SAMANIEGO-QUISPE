@@ -1,0 +1,14 @@
+### Health check
+GET http://localhost:8000/health/
+
+### Listar productos
+GET http://localhost:8000/api/products/
+
+### Crear producto
+POST http://localhost:8000/api/products/
+Content-Type: application/json
+
+{"nombre": "Audifonos Sony", "precio": "199.90", "stock": 15, "categoria": "Accesorios"}
+
+### Detalle
+GET http://localhost:8000/api/products/1/
